@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>LoadLedger Documentation — Pure-Forge Capacity &amp; Budgets for Jira Cloud</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="nav-inner">
+      <a class="brand" href="index.html"><span class="brand-badge">LL</span> LoadLedger</a>
+      <nav>
+        <a class="active" href="index.html">Documentation</a>
+        <a href="privacy.html">Privacy &amp; Security</a>
+        <a href="terms.html">EULA / Terms</a>
+        <a href="support.html">Support</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="card">
+      <span class="pill">Runs on Atlassian • Zero External Egress • Zero-PII Storage</span>
+      <h1>LoadLedger for Jira Cloud</h1>
+      <p>
+        <strong>LoadLedger</strong> unifies multi-week <strong>Team Capacity Planning</strong>,
+        <strong>Project Budgets &amp; Gross Margin Forecasting</strong>, and
+        <strong>Native <code>asUser</code> Jira Time Logging</strong> inside a single
+        pure-Forge Jira Cloud app. All computation and storage stay 100% inside Atlassian Cloud.
+      </p>
+
+      <h2>Quick Start (2 Minutes)</h2>
+      <ol>
+        <li>Install <strong>LoadLedger</strong> from the Atlassian Marketplace into your Jira Cloud site.</li>
+        <li>Open <strong>Apps &rarr; LoadLedger — Capacity &amp; Budgets</strong> (or open <strong>Capacity &amp; Budget</strong> inside any Jira project sidebar).</li>
+        <li>Your Jira projects, active issues, and assignees sync automatically via native Jira REST APIs.</li>
+        <li>Click any weekly cell to split planned hours across multiple projects, repeat across 2–12 weeks, log PTO, or use <strong>1-Click Auto-Rebalance</strong> to shift excess hours to available teammates.</li>
+      </ol>
+
+      <h2>Core Features</h2>
+      <ul>
+        <li><strong>4W / 8W / 12W Capacity Heatmap:</strong> Handles 1,000+ person organizations smoothly with company holiday deductions, member PTO tracking, and stacked multi-project bars.</li>
+        <li><strong>1-Click Auto-Rebalance (&ldquo;Fix Overload&rdquo;):</strong> Recommends underutilized same-role/same-team peers with live cost impact and instant Undo.</li>
+        <li><strong>Auto-Plan from Active Jira Issues:</strong> Packs remaining Jira estimates (or Story Points fallback) into open capacity slots without overwriting manual schedules.</li>
+        <li><strong>Multi-Currency Project Budgets, Epic Rollups &amp; CFO Exports:</strong> Track actual worklog burn vs. forward forecast, client billable margins, printable PDF summaries, and Excel-safe CSV exports.</li>
+        <li><strong>Role-Based Rate Cards &amp; 3-Tier Server-Side RBAC:</strong> Enforces <code>FINANCIAL_ADMIN</code>, <code>CAPACITY_MANAGER</code>, and <code>STANDARD_USER</code> access via Jira&apos;s native <code>/mypermissions</code> API—redacting salary cost rates and project budgets for non-finance users.</li>
+        <li><strong>Native <code>asUser</code> Time Logging:</strong> Writes worklogs directly as the logged-in Jira user (never an impersonated app bot) so native Jira JQL <code>worklogAuthor = currentUser()</code> filters remain 100% accurate.</li>
+      </ul>
+
+      <h2>1-Click Migration from Tempo CSV Exports</h2>
+      <p>
+        Click <strong>Import Tempo CSV</strong> on the Capacity Heatmap toolbar to upload or paste
+        Tempo Capacity schedules (<code>User, Project Key, Start Date, Planned Hours</code>) or
+        rate sheets (<code>User, Cost Rate, Billable Rate, Weekly Cap</code>). Parsing runs 100%
+        client-side in your browser with a dry-run diff preview before writing to Forge storage.
+      </p>
+    </section>
+  </main>
+  <footer>&copy; 2026 LoadLedger Labs. Built 100% on Atlassian Forge.</footer>
+</body>
+</html>

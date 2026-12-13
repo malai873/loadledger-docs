@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy &amp; Data Security — LoadLedger for Jira Cloud</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="nav-inner">
+      <a class="brand" href="index.html"><span class="brand-badge">LL</span> LoadLedger</a>
+      <nav>
+        <a href="index.html">Documentation</a>
+        <a class="active" href="privacy.html">Privacy &amp; Security</a>
+        <a href="terms.html">EULA / Terms</a>
+        <a href="support.html">Support</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="card">
+      <span class="pill">Effective Date: December 13, 2026</span>
+      <h1>Privacy Policy &amp; Data Security Statement</h1>
+      <p>
+        <strong>LoadLedger Labs</strong> built <strong>LoadLedger for Jira Cloud</strong> strictly on
+        <strong>Atlassian Forge</strong> under the <strong>Runs on Atlassian</strong> zero-egress architecture.
+        Your Jira data never leaves your Atlassian Cloud environment.
+      </p>
+
+      <h2>1. Zero External Egress &amp; Zero Third-Party Sub-Processors</h2>
+      <ul>
+        <li>LoadLedger declares <strong>zero</strong> <code>permissions.external</code> or outbound <code>fetch</code> domains in its Atlassian Forge manifest.</li>
+        <li>LoadLedger operates <strong>zero</strong> external servers, external databases, analytics trackers, or third-party AI APIs.</li>
+        <li>All compute and key-value storage (<code>storage:app</code>) execute solely within Atlassian&apos;s cloud infrastructure and inherit your Atlassian Data Residency controls.</li>
+      </ul>
+
+      <h2>2. Zero-PII Storage Policy (GDPR-Aligned)</h2>
+      <p>
+        LoadLedger stores only operational configuration inside Atlassian Forge App Storage
+        (project budgets, role rate cards, weekly hour allocations, PTO hours, and company holiday dates)
+        keyed by opaque Atlassian <code>accountId</code> identifiers.
+      </p>
+      <ul>
+        <li>LoadLedger <strong>never persists</strong> user display names, email addresses, avatars, or personal profile fields inside Forge storage.</li>
+        <li>Display names are resolved dynamically at runtime from your Jira Cloud instance via Atlassian&apos;s authenticated REST APIs (<code>read:jira-user</code>) and discarded after rendering.</li>
+      </ul>
+
+      <h2>3. Role-Based Access Control (RBAC)</h2>
+      <p>
+        Every request is authenticated using Atlassian&apos;s native Forge context and authorized against
+        Jira&apos;s <code>/rest/api/3/mypermissions</code> API. Financial data (cost rates, billable rates,
+        rate cards, and project budgets) is redacted server-side for non-Financial Admin users.
+      </p>
+
+      <h2>4. Data Retention &amp; Deletion</h2>
+      <p>
+        Because all LoadLedger data resides exclusively inside your Atlassian Cloud site&apos;s Forge App Storage,
+        uninstalling LoadLedger or following Atlassian&apos;s standard app data removal process deletes app storage
+        according to Atlassian Cloud retention policies. For data privacy inquiries, contact
+        <a href="mailto:malai873@gmail.com">malai873@gmail.com</a>.
+      </p>
+    </section>
+  </main>
+  <footer>&copy; 2026 LoadLedger Labs. Pure-Forge Zero-Egress Architecture.</footer>
+</body>
+</html>
