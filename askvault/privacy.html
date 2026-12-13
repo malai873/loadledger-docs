@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy &amp; Data Security — AskVault for Confluence Cloud</title>
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+<body>
+  <header>
+    <div class="nav-inner">
+      <a class="brand" href="index.html"><span class="brand-badge">AV</span> AskVault</a>
+      <nav>
+        <a href="index.html">Documentation</a>
+        <a class="active" href="privacy.html">Privacy &amp; Security</a>
+        <a href="terms.html">EULA / Terms</a>
+        <a href="support.html">Support</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="card">
+      <span class="pill">Effective Date: December 13, 2026</span>
+      <h1>Privacy Policy &amp; Data Security Statement</h1>
+      <p>
+        <strong>LoadLedger Labs</strong> built <strong>AskVault for Confluence Cloud</strong> strictly on
+        <strong>Atlassian Forge</strong> under the <strong>Runs on Atlassian</strong> zero-egress architecture.
+        Your Confluence questions, answers, and knowledge base data never leave your Atlassian Cloud environment.
+      </p>
+
+      <h2>1. Zero External Egress &amp; Zero Third-Party Sub-Processors</h2>
+      <ul>
+        <li>AskVault declares <strong>zero</strong> <code>permissions.external</code> or outbound <code>fetch</code> domains in its Atlassian Forge manifest.</li>
+        <li>AskVault operates <strong>zero</strong> external servers, external databases, analytics trackers, or third-party AI APIs.</li>
+        <li>All compute and sharded key-value storage (<code>storage:app</code>) execute solely within Atlassian&apos;s cloud infrastructure and inherit your Atlassian Data Residency controls.</li>
+      </ul>
+
+      <h2>2. Zero-PII Storage Policy (GDPR-Aligned)</h2>
+      <p>
+        AskVault stores Q&amp;A thread content, votes, tags, linked Confluence page references, and per-space
+        governance settings inside Atlassian Forge App Storage keyed strictly by opaque Atlassian
+        <code>accountId</code> identifiers.
+      </p>
+      <ul>
+        <li>AskVault <strong>never persists</strong> user display names, email addresses, avatars, or personal profile fields inside Forge storage.</li>
+        <li>Display names are resolved dynamically at runtime from your Confluence Cloud instance via Atlassian&apos;s authenticated Confluence v2 bulk user API (<code>POST /wiki/api/v2/users-bulk</code>) and discarded after rendering.</li>
+      </ul>
+
+      <h2>3. Confluence Space Visibility &amp; Server-Side RBAC</h2>
+      <p>
+        Every resolver request is authenticated using Atlassian&apos;s native Forge context and checks Confluence
+        space visibility strictly under the caller&apos;s own user token (<code>api.asUser()</code>). Users can
+        never read, ask, answer, vote on, merge, or promote questions belonging to restricted Confluence spaces
+        they do not have permission to view. Space Expert and AskVault Admin rules are enforced server-side.
+      </p>
+
+      <h2>4. Data Retention &amp; Deletion</h2>
+      <p>
+        Because all AskVault data resides exclusively inside your Atlassian Cloud site&apos;s Forge App Storage,
+        uninstalling AskVault or following Atlassian&apos;s standard app data removal process deletes app storage
+        according to Atlassian Cloud retention policies. For data privacy inquiries, contact
+        <a href="mailto:loadledgerlabs+askvault@gmail.com">loadledgerlabs+askvault@gmail.com</a>.
+      </p>
+    </section>
+  </main>
+  <footer>&copy; 2026 LoadLedger Labs. Pure-Forge Zero-Egress Architecture.</footer>
+</body>
+</html>

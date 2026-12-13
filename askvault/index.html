@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AskVault Documentation — Pure-Forge Q&amp;A &amp; Verified Knowledge Base for Confluence Cloud</title>
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+<body>
+  <header>
+    <div class="nav-inner">
+      <a class="brand" href="index.html"><span class="brand-badge">AV</span> AskVault</a>
+      <nav>
+        <a class="active" href="index.html">Documentation</a>
+        <a href="privacy.html">Privacy &amp; Security</a>
+        <a href="terms.html">EULA / Terms</a>
+        <a href="support.html">Support</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="card">
+      <span class="pill">Runs on Atlassian • Zero External Egress • Zero-PII Storage</span>
+      <h1>AskVault for Confluence Cloud</h1>
+      <p>
+        <strong>AskVault</strong> is the modern, <strong>Pure-Forge (&ldquo;Runs on Atlassian&rdquo;)</strong>
+        Q&amp;A and Verified Knowledge Base built natively for Confluence Cloud. Unlike legacy Connect
+        Q&amp;A apps that only index question titles or route company knowledge through external servers,
+        AskVault delivers instant full-text search across every title, body, verified answer, tag, and
+        linked Confluence page—100% inside Atlassian Cloud.
+      </p>
+
+      <h2>Quick Start (2 Minutes)</h2>
+      <ol>
+        <li>Install <strong>AskVault</strong> from the Atlassian Marketplace into your Confluence Cloud site.</li>
+        <li>Open <strong>Apps &rarr; AskVault — Q&amp;A Knowledge Base</strong> globally, open <strong>Space Q&amp;A</strong> inside any Confluence space sidebar, or type <code>/AskVault</code> to embed a live Q&amp;A feed macro inside any Confluence page.</li>
+        <li>Your accessible global Confluence spaces and recent pages sync automatically using native Confluence v2 REST APIs under the signed-in user&apos;s permissions.</li>
+        <li>Configure optional <strong>Experts-Only</strong> answer policies and freshness TTLs (90, 180, or 365 days) under <strong>Space Permissions &amp; Health</strong>.</li>
+      </ol>
+
+      <h2>Core Features</h2>
+      <ul>
+        <li><strong>Instant Full-Text Search Across Answers &amp; Linked Pages:</strong> Sub-10ms deterministic BM25-style ranking across 5,000+ Q&amp;A threads—matching terms inside verified answer bodies, inline code snippets, tags, and linked Confluence pages with exact match-location snippets.</li>
+        <li><strong>Real-Time Duplicate Question Prevention &amp; 1-Click Merge:</strong> Surfaces existing verified answers as users type a new question, and lets Space Experts merge duplicate threads in 1 click—consolidating votes, tags, and answers into one canonical thread.</li>
+        <li><strong>Verified Answers with Freshness Decay &amp; Triage Queue:</strong> Mark official answers with configurable 90 / 180 / 365-day review windows. Expiring and stale verified answers automatically surface in the <strong>Freshness &amp; Triage Queue</strong> for 1-click re-verification.</li>
+        <li><strong>1-Click Promote to Native Confluence Page:</strong> Convert any verified Q&amp;A thread into a clean, XSS-escaped Confluence Cloud page via native <code>asUser()</code> v2 Pages API—or re-sync updates back to the linked page without duplicating pages.</li>
+        <li><strong>Per-Space Experts-Only RBAC Governance:</strong> Enable AskVault per space, let everyone ask questions while restricting answers in sensitive spaces (Security, HR, Legal, Finance) to designated Space Experts, and delegate AskVault Admins cleanly.</li>
+        <li><strong>Knowledge Health &amp; Top Experts Analytics:</strong> Track resolution rate, median time-to-first-answer, space health, stale verified answers, top contributors, and export Excel-safe CSV reports.</li>
+      </ul>
+
+      <h2>1-Click Migration from Legacy Q&amp;A Apps (CSV &amp; JSON)</h2>
+      <p>
+        Migrating off <em>Questions for Confluence</em> or legacy Atlassian Connect Q&amp;A apps ahead of
+        Connect End of Support? Click <strong>Migrate Legacy Q&amp;A</strong> on the toolbar to upload or
+        paste CSV/JSON exports. AskVault parses headers client-side, validates target Confluence spaces,
+        preserves historical dates and accepted answers, and imports threads cleanly into sharded Forge storage.
+      </p>
+    </section>
+  </main>
+  <footer>&copy; 2026 LoadLedger Labs. Built 100% on Atlassian Forge.</footer>
+</body>
+</html>
