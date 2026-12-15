@@ -35,30 +35,35 @@
         <li>All compute and key-value storage (<code>storage:app</code>) execute solely within Atlassian&apos;s cloud infrastructure and inherit your Atlassian Data Residency controls.</li>
       </ul>
 
-      <h2>2. Zero-PII Storage Policy (GDPR-Aligned)</h2>
+      <h2>2. Zero Atlassian Profile PII Stored (GDPR-Aligned)</h2>
       <p>
-        LoadLedger stores only operational configuration inside Atlassian Forge App Storage
-        (project budgets, role rate cards, weekly hour allocations, PTO hours, and company holiday dates)
-        keyed by opaque Atlassian <code>accountId</code> identifiers.
+        LoadLedger stores only operational configuration and customer-authored planning data inside Atlassian
+        Forge App Storage (project budgets, role rate cards, weekly hour allocations and optional allocation notes,
+        member PTO hours, company holiday dates, per-user recent worklog entries logged through LoadLedger,
+        Financial Admin allowlist IDs, and admin diagnostic notes) keyed strictly by opaque Atlassian
+        <code>accountId</code> identifiers.
       </p>
       <ul>
-        <li>LoadLedger <strong>never persists</strong> user display names, email addresses, avatars, or personal profile fields inside Forge storage.</li>
+        <li>LoadLedger <strong>never persists</strong> Atlassian user display names, email addresses, avatars, or personal profile fields inside Forge storage.</li>
         <li>Display names are resolved dynamically at runtime from your Jira Cloud instance via Atlassian&apos;s authenticated REST APIs (<code>read:jira-user</code>) and discarded after rendering.</li>
+        <li>Customers retain full control over any free-text notes (such as allocation notes, worklog comments, or admin diagnostic notes) and are advised not to enter sensitive personal data into free-text fields.</li>
       </ul>
 
       <h2>3. Role-Based Access Control (RBAC)</h2>
       <p>
         Every request is authenticated using Atlassian&apos;s native Forge context and authorized against
         Jira&apos;s <code>/rest/api/3/mypermissions</code> API. Financial data (cost rates, billable rates,
-        rate cards, and project budgets) is redacted server-side for non-Financial Admin users.
+        rate cards, and project budgets) and admin diagnostic notes are redacted server-side for non-Financial Admin users.
       </p>
 
-      <h2>4. Data Retention &amp; Deletion</h2>
+      <h2>4. Data Retention, Deletion &amp; Data Subject Rights (GDPR / CCPA)</h2>
       <p>
         Because all LoadLedger data resides exclusively inside your Atlassian Cloud site&apos;s Forge App Storage,
-        uninstalling LoadLedger or following Atlassian&apos;s standard app data removal process deletes app storage
-        according to Atlassian Cloud retention policies. For data privacy inquiries, contact
-        <a href="mailto:loadledgerlabs@gmail.com">loadledgerlabs@gmail.com</a>.
+        your organization remains the Data Controller and can inspect, edit, or delete operational records directly
+        within the app or delete all app storage by uninstalling LoadLedger according to Atlassian Cloud retention
+        policies. Individuals seeking access, rectification, or erasure under GDPR, CCPA, or applicable privacy laws
+        should contact their organization&apos;s Atlassian Site Administrator or email
+        <a href="mailto:loadledgerlabs@gmail.com">loadledgerlabs@gmail.com</a> for assistance.
       </p>
     </section>
   </main>
