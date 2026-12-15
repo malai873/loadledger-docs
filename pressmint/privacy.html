@@ -23,9 +23,9 @@
       <span class="pill">Effective Date: December 15, 2026</span>
       <h1>Privacy Policy &amp; Local Processing Guarantee</h1>
       <p>
-        <strong>LoadLedger Labs</strong> built <strong>PressMint for Figma</strong> to run
-        <strong>100% locally on your computer</strong>. Your Figma frames, typography, images, and exported PDFs
-        never leave your device.
+        <strong>LoadLedger Labs</strong> built <strong>PressMint for Figma</strong> to process designs
+        <strong>100% locally on your computer</strong>. Your Figma frames, slides, typography, images,
+        and exported PDFs never leave your device.
       </p>
 
       <h2>1. Zero Design Data Uploads</h2>
@@ -34,23 +34,31 @@
         <li>PressMint operates <strong>zero</strong> file-processing servers, cloud storage buckets, analytics trackers, or telemetry beacons.</li>
       </ul>
 
-      <h2>2. Minimal Network Access (Optional License Verification Only)</h2>
+      <h2>2. Minimal Network Access (Optional Pro License Verification Only)</h2>
       <ul>
         <li>PressMint&apos;s Figma manifest restricts outbound network access solely to <code>https://api.polar.sh</code>.</li>
-        <li>A network request is made <strong>only</strong> if you choose to enter a Pro license key to verify its validity with our Merchant of Record, <strong>Polar.sh</strong>. Free users never trigger any outbound network requests.</li>
-        <li>Validated license status and your local export preferences are stored locally in Figma&apos;s <code>figma.clientStorage</code> on your device.</li>
+        <li>Free users never trigger any outbound network requests.</li>
+        <li>If you enter an optional Pro license key, PressMint sends only your license key, PressMint&apos;s public Organization ID, and (when applicable) a device activation ID to <strong>Polar.sh</strong> to activate, validate, or deactivate the license.</li>
+        <li>Active Pro keys perform a quiet periodic background revalidation check (every 7 days for Annual plans; every 30 days for Lifetime/Team plans) when the plugin opens to confirm active subscription status, with a generous offline grace window.</li>
       </ul>
 
-      <h2>3. Payment &amp; Billing Data</h2>
+      <h2>3. Local Storage on Your Device (`figma.clientStorage`)</h2>
+      <ul>
+        <li>PressMint stores your export preset preferences, local monthly free-export counter, and (if activated) your license key metadata locally inside Figma&apos;s per-user <code>figma.clientStorage</code>. This data is never embedded inside <code>.fig</code> files or shared with collaborators.</li>
+        <li>PressMint does <strong>not</strong> store customer email addresses or personal profile data in <code>figma.clientStorage</code>.</li>
+      </ul>
+
+      <h2>4. Payment &amp; Billing Data</h2>
       <p>
         Optional Pro purchases are processed directly by <strong>Polar.sh</strong> as Merchant of Record.
-        LoadLedger Labs never receives or stores your credit card details. Polar&apos;s privacy policy governs checkout and tax invoicing.
+        LoadLedger Labs never receives or stores your payment card details. Polar&apos;s privacy policy governs checkout, VAT/sales tax invoicing, and the Customer Portal.
       </p>
 
-      <h2>4. Contact &amp; Data Removal</h2>
+      <h2>5. Deleting Local Data &amp; Contact</h2>
       <p>
-        You can remove stored preferences and cached license keys at any time inside the plugin&apos;s <strong>License</strong> tab.
-        For privacy questions, email <a href="mailto:loadledgerlabs@gmail.com">loadledgerlabs@gmail.com</a>.
+        You can delete your stored export preferences and remove/deactivate any cached license key at any time
+        by clicking <strong>Reset local data</strong> inside the plugin&apos;s <strong>License / Go Pro</strong> tab.
+        For privacy inquiries, email <a href="mailto:loadledgerlabs@gmail.com">loadledgerlabs@gmail.com</a>.
       </p>
     </section>
   </main>
